@@ -11,16 +11,18 @@ The Renku UI is a web interface written in [TypeScript](https://www.typescriptla
 
 We still maintain a backend-for-frontend component based on [Express](https://expressjs.com/) that will be phased out in the future.
 
-## Contributing
+## Contribute
 
-We welcome contributions and feedback from everyone! Our code is [licensed as Apache 2.0](https://github.com/SwissDataScienceCenter/renku-ui/blob/main/LICENSE). As part of the Renku project, we are backed by the [Swiss Data Science Center](https://www.datascience.ch/about), a joint venture between Swiss universities.
+We welcome contributions and feedback from everyone! Our code is [licensed as Apache 2.0](https://github.com/SwissDataScienceCenter/renku-ui/blob/main/LICENSE).
 
-### Provide feedback or signal bugs
+### Feedback and bug reports
 
-If you wish to provide feedback, signal bugs, or suggest features, please start a new discussion in the [Discussions section](https://github.com/SwissDataScienceCenter/renku-ui/discussions). There is no poor question, nor useless but report! And you don't need to deal with categories and labels as in the Issues section; a maintainer will care about opening issues with all the details for developers to work on them.
+If you wish to provide feedback, signal bugs, or suggest features, please start a new discussion in the [Discussions section](https://github.com/SwissDataScienceCenter/renku-ui/discussions). There is no poor question nor useless bug report! There, you don't need to deal with categories and labels as in the Issues section; a maintainer will care about opening issues with all the details for developers to work on them.
 
 ### Develop
 
+You can start developing with just an `npm install` command! Please look at the [[Develop]] page for additional details.
 
+## Who we are
 
-
+As part of the [Renku](https://github.com/SwissDataScienceCenter/renku) project, Renku UI is backed by the [Swiss Data Science Center](https://www.datascience.ch/about), a joint venture between Swiss universities. We care about the open source community and welcome (and encourage!) any contribution.
