@@ -13,6 +13,10 @@ We still maintain a backend-for-frontend component based on [Express](https://ex
 
 ## :technologist: Contribute
 
+:construction: TODO 
+
+> We should make a separate contribution guidelines file
+
 We welcome contributions and feedback from everyone! Our code is [licensed as Apache 2.0](https://github.com/SwissDataScienceCenter/renku-ui/blob/main/LICENSE).
 
 ### Feedback and bug reports
