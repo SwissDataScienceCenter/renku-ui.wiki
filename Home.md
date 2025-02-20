@@ -17,11 +17,12 @@ We welcome contributions and feedback from everyone! Our code is [licensed as Ap
 
 ### Feedback and bug reports
 
-If you wish to provide feedback, signal bugs, or suggest features, please start a new discussion in the [Discussions section](https://github.com/SwissDataScienceCenter/renku-ui/discussions). There is no poor question nor useless bug report! There, you don't need to deal with categories and labels as in the Issues section; a maintainer will care about opening issues with all the details for developers to work on them.
+If you wish to provide feedback, signal bugs, or suggest features, please start a new discussion in the [Discussions section](https://github.com/SwissDataScienceCenter/renku-ui/discussions). There is no poor question nor useless bug report! A maintainer will care about opening issues with all the details so that developers can work on them.
 
 ### Develop
 
-You can start developing with just an `npm install` command! Please look at the [[Develop]] page for additional details.
+You can start developing with just an `npm install` command! Please have a look at the [[Develop]] page for additional details.
+
 
 ## Who we are
 
