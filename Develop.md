@@ -58,6 +58,14 @@ If you wish to contribute new Pull requests, your code must satisfy specific sta
 
 If you add new features or introduce bigger changes, you might need to adjust or add new tests. See the following section.
 
+### Commits
+
+:construction: TODO
+
+### Releases
+
+:construction: TODO
+
 ## :test_tube: Tests
 
 :construction: TODO
