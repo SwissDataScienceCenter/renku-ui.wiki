@@ -32,15 +32,15 @@ The easiest way to get a deployment up and running is to use our CI automation o
 
 You can now run the [run-telepresence script](https://github.com/SwissDataScienceCenter/renku-ui/blob/main/client/run-telepresence.sh), provide the PR number, and access the instance from the URL you got from Renku Bot. Mind that it takes up to a minute for the new telpresence-injected pod to start serving pages; until that moment, the page you get won't come from your local code.
 
-> :information_source: The CI workflow will update the deployment every time you commit and push to the same PR. This means the deployment will be updated within a few minutes with your latest additions and, as soon as you stop telepresence, an up-to-date UI pod will pick your latest changes.
+> :information_source: The CI workflow will update the deployment every time you commit and push to the PR. This means the deployment will be updated within a few minutes with your latest additions and, as soon as you stop telepresence, an up-to-date UI pod will pick your changes.
 
-> :warning: Telepresence might occasionally get stuck when the connection with your laptop is lost and the URL lead to a 50x page. The quickest fix requires running `telepresence uninstall --all-agents` and wait until a new pod comes online. You can then re-start telepresence.
+> :warning: Telepresence might occasionally get stuck when the connection with your laptop is suddenly lost. When that happens, the UI won't load and you'll see a 50x page instead. The quickest fix requires running `telepresence uninstall --all-agents` and wait until a new pod comes online. You can then re-start telepresence.
 
 ### Mock responses
 
 You can use the Cypress tests in the `tests` folder to mock API responses easily. There are no additional requirements.
 
-See the [Cypress tests](#cypress-tests) section for further information.
+See the [Tests](#tests) section for further information.
 
 ## :technologist: Coding guidelines
 
@@ -56,6 +56,6 @@ If you wish to contribute new Pull requests, your code must satisfy specific sta
 
 If you add new features or introduce bigger changes, you might need to adjust or add new tests. See the following section
 
-## :test_tube: Test
+## :test_tube: Tests
 
 :construction: TODO
