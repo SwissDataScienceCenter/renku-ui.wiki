@@ -4,6 +4,12 @@
 
 Developing for Renku UI is easy! You will only need a recent version of [NPM](https://www.npmjs.com/) and [Git](https://git-scm.com/).
 
+## :thought_balloon: Should I contribute?
+
+Everyone is welcome to contribute! You can pick any issue from the [Issues](https://github.com/SwissDataScienceCenter/renku-ui/issues) section. We keep that list curated so that all entries are actionable, but feel free to ask in a comment when in doubt.
+
+Trivial fixes, like correcting typos or adjusting classes, don't need a reference issue. New features or bigger changes that do not reference an issue should be first discussed in the [Discussions](https://github.com/SwissDataScienceCenter/renku-ui/discussions) section to be sure the necessary details have been taken into account (E.G: backend/networking changes required?).
+
 ## :runner:  Getting started
 
 Once you clone the Renku UI repository locally, go into the `client` folder and install the dependencies with the `npm install` command. You can now start the [Vite](https://vite.dev/) server with the command `npm run start` and the interface will be available at the local URL [localhost:3000](http://localhost:3000).
@@ -38,11 +44,18 @@ See the [Cypress tests](#cypress-tests) section for further information.
 
 ## :technologist: Coding guidelines
 
-If you wish to contribute Pull requests, your code needs to satisfy the following conditions:
+If you wish to contribute new Pull requests, your code must satisfy specific standards we have set to simplify collaboration with the broader community.
 
-* Be properly formatted: you can run the `npm run format` command to format all the files automatically. We use [Prettier](https://prettier.io/) and you can easily integrate it into the most popular IDEs. We recommend you use the [Husky](https://typicode.github.io/husky/) automation we have in the main folder (install with `npm install`) to automatically format your code when committing.
-* Do not contain any linting error: you can run `npm run lint` to list them. We use [ESLint](https://eslint.org/) with [a few standard plugins and some customizations](https://github.com/SwissDataScienceCenter/renku-ui/blob/main/client/.eslintrc.json). As for Prettier, you can easily integrate it into most IDEs and text editors.
+* Use the right tool for the right purpose: we stick to frameworks instead of reinventing the wheel. Here is a list of the most important tools and when they do:
+  * [Bootstrap](https://getbootstrap.com/): use the classes provided by Boostrap instead of creating new classes. For most components, they are sufficient. Feel free to pick the abstracted Bootstrap-specific components from [Reactstrap](https://reactstrap.github.io/).
+  * [Redux Toolkit](https://redux-toolkit.js.org/): fetch the code from the APIs using the tools from RTK Query. Store volatile data (E.G. user inputs) with local React states. If you _really_ need to share data with other components, creating new slices with RTK is fine, but consider encoding the information in the URL wherever it makes sense (E.G. search filters in query parameters and modals/offcanvas state in URL hashes) to guarantee smooth navigation.
+* Try to use similar patterns: we don't have a comprehensive list, but you check the solutions used in the UI and try to re-use them. Every deployment has a [Storybook](https://storybook.js.org/) section available at `<base_URL>/storybook/` with a list of common patterns and examples.
+* Format your code: you can run the `npm run format` command to format all the files automatically. We use [Prettier](https://prettier.io/) to keep the coding style consistent. You can easily integrate it into the most popular IDEs. We recommend using the [Husky](https://typicode.github.io/husky/) automation we have in the main folder (install with `npm install`) to automatically format your code when committing.
+* Avoid bad practices that will be marked as linting errors: you can run `npm run lint` to see what's the status of your code. We use [ESLint](https://eslint.org/) with [a few standard plugins and some customizations](https://github.com/SwissDataScienceCenter/renku-ui/blob/main/client/.eslintrc.json). As for Prettier, you can easily integrate it into most IDEs and text editors.
 * Adhere to our [Coding Guidelines](https://github.com/SwissDataScienceCenter/renku-ui/blob/main/CODING_GUIDELINES.md): we don't have any automation here, but reviews will point out inconsistencies.
 
-If you add new features or introduce bigger changes, you might need to adjust or add new tests.
+If you add new features or introduce bigger changes, you might need to adjust or add new tests. See the following section
 
+## :test_tube: Test
+
+:construction: TODO
