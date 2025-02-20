@@ -46,15 +46,17 @@ See the [Tests](#test_tube-tests) section for further information.
 
 If you wish to contribute new Pull requests, your code must satisfy specific standards we have set to simplify collaboration with the broader community.
 
-* Use the right tool for the right purpose: we stick to frameworks instead of reinventing the wheel. Here is a list of the most important tools and when they do:
+* Use the right tool for the right purpose: we stick to frameworks instead of reinventing the wheel. These includes:
   * [Bootstrap](https://getbootstrap.com/): use the classes provided by Boostrap instead of creating new classes. For most components, they are sufficient. Feel free to pick the abstracted Bootstrap-specific components from [Reactstrap](https://reactstrap.github.io/).
-  * [Redux Toolkit](https://redux-toolkit.js.org/): fetch the code from the APIs using the tools from RTK Query. Store volatile data (E.G. user inputs) with local React states. If you _really_ need to share data with other components, creating new slices with RTK is fine, but consider encoding the information in the URL wherever it makes sense (E.G. search filters in query parameters and modals/offcanvas state in URL hashes) to guarantee smooth navigation.
-* Try to use similar patterns: we don't have a comprehensive list, but you check the solutions used in the UI and try to re-use them. Every deployment has a [Storybook](https://storybook.js.org/) section available at `<base_URL>/storybook/` with a list of common patterns and examples.
+  * [Redux Toolkit](https://redux-toolkit.js.org/): fetch the code from the APIs using the tools from [RTK Query](https://redux-toolkit.js.org/rtk-query/overview). Store volatile data (E.G. user inputs) using local React states. If you _really_ need to share data with other components, creating new slices with RTK is fine, but consider encoding the information in the URL wherever it makes sense (E.G. search filters in query parameters and modals/offcanvas state in URL hashes) to guarantee smooth navigation.
+  
+  If you are in doubt, check other files in the `/client/src/features` folders and see how things are handled in other components.
+* Try to use similar UX patterns: we try to keep the UX consistent everywhere by re-using similar components and interactions. Every deployment has a [Storybook](https://storybook.js.org/) section available at `<base_URL>/storybook/` with a list of common patterns and examples. When in doubt, look for similar interactions in the UI, or feel free to ask before implementing a totally new pattern that might not be ideal.
 * Format your code: you can run the `npm run format` command to format all the files automatically. We use [Prettier](https://prettier.io/) to keep the coding style consistent. You can easily integrate it into the most popular IDEs. We recommend using the [Husky](https://typicode.github.io/husky/) automation we have in the main folder (install with `npm install`) to automatically format your code when committing.
-* Avoid bad practices that will be marked as linting errors: you can run `npm run lint` to see what's the status of your code. We use [ESLint](https://eslint.org/) with [a few standard plugins and some customizations](https://github.com/SwissDataScienceCenter/renku-ui/blob/main/client/.eslintrc.json). As for Prettier, you can easily integrate it into most IDEs and text editors.
+* Run the linter to point out bad coding practices: you can run `npm run lint` to see the status of your code. We use [ESLint](https://eslint.org/) with [a few standard plugins and some customizations](https://github.com/SwissDataScienceCenter/renku-ui/blob/main/client/.eslintrc.json). As for Prettier, you can easily integrate it into most IDEs and text editors.
 * Adhere to our [Coding Guidelines](https://github.com/SwissDataScienceCenter/renku-ui/blob/main/CODING_GUIDELINES.md): we don't have any automation here, but reviews will point out inconsistencies.
 
-If you add new features or introduce bigger changes, you might need to adjust or add new tests. See the following section
+If you add new features or introduce bigger changes, you might need to adjust or add new tests. See the following section.
 
 ## :test_tube: Tests
 
