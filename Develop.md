@@ -4,7 +4,7 @@
 
 Developing for Renku UI is easy! You will only need a recent version of [NPM](https://www.npmjs.com/) and [Git](https://git-scm.com/).
 
-## Getting started
+## :runner:  Getting started
 
 Once you clone the Renku UI repository locally, go into the `client` folder and install the dependencies with the `npm install` command. You can now start the [Vite](https://vite.dev/) server with the command `npm run start` and the interface will be available at the local URL [localhost:3000](http://localhost:3000).
 
@@ -20,11 +20,9 @@ The second approach relies on the existing Cypress tests in the `tests` folder t
 ### Full deployment
 
 If you have access to a full Renkulab dev deployment on the [SDSC Kubernetes infrastructure](https://rancher.iac.dev.renku.ch/), 
-you can use [Telepresence](https://www.telepresence.io/) to swap the `renku-ui` pod with a local instance of the UI.
+you can use [Telepresence](https://www.telepresence.io/) to swap the `renku-ui` pod with a local instance of the UI. That requires installing also [Docker](https://www.docker.com/) and [Kubectl](https://kubernetes.io/docs/reference/kubectl/) to run a local instance of the UI and connect to the cluster.
 
-You need to install [NPM](https://www.npmjs.com/) to get the dependencies. Then you need [Telepresence](https://www.telepresence.io/), [Docker](https://www.docker.com/), and [Kubectl](https://kubernetes.io/docs/reference/kubectl/) to run a local instance of the UI and connect to the cluster.
-
-The easiest way to get a deployment up and running is to use our CI automation on GitHub. Create a new PR with at least one commit and include a line with the text `/deploy` in the description. This will trigger the [acceptance-tests](https://github.com/SwissDataScienceCenter/renku-ui/blob/main/.github/workflows/acceptance-tests.yml) workflow that deploys a dev instance of Renkulab reachable at the URL `https://renku-ci-ui-<PR_number>.dev.renku.ch/`. The process takes a few minutes and Renku Bot will post the exact URL.
+The easiest way to get a deployment up and running is to use our CI automation on GitHub. Create a new PR with at least one commit and include a line with the text `/deploy` in the description. This will trigger the [acceptance-tests](https://github.com/SwissDataScienceCenter/renku-ui/blob/main/.github/workflows/acceptance-tests.yml) workflow that deploys a dev instance of Renkulab reachable at the URL `https://renku-ci-ui-<PR_number>.dev.renku.ch/`. The process takes a few minutes and Renku Bot will post the exact URL. Export users can further customize the deployment ([renku-action reference](https://github.com/SwissDataScienceCenter/renku-actions/tree/master/check-pr-description)).
 
 You can now run the [run-telepresence script](https://github.com/SwissDataScienceCenter/renku-ui/blob/main/client/run-telepresence.sh), provide the PR number, and access the instance from the URL you got from Renku Bot. Mind that it takes up to a minute for the new telpresence-injected pod to start serving pages; until that moment, the page you get won't come from your local code.
 
@@ -37,4 +35,14 @@ You can now run the [run-telepresence script](https://github.com/SwissDataScienc
 You can use the Cypress tests in the `tests` folder to mock API responses easily. There are no additional requirements.
 
 See the [Cypress tests](#cypress-tests) section for further information.
+
+## :technologist: Coding guidelines
+
+If you wish to contribute Pull requests, your code needs to satisfy the following conditions:
+
+* Be properly formatted: you can run the `npm run format` command to format all the files automatically. We use [Prettier](https://prettier.io/) and you can easily integrate it into the most popular IDEs. We recommend you use the [Husky](https://typicode.github.io/husky/) automation we have in the main folder (install with `npm install`) to automatically format your code when committing.
+* Do not contain any linting error: you can run `npm run lint` to list them. We use [ESLint](https://eslint.org/) with [a few standard plugins and some customizations](https://github.com/SwissDataScienceCenter/renku-ui/blob/main/client/.eslintrc.json). As for Prettier, you can easily integrate it into most IDEs and text editors.
+* Adhere to our [Coding Guidelines](https://github.com/SwissDataScienceCenter/renku-ui/blob/main/CODING_GUIDELINES.md): we don't have any automation here, but reviews will point out inconsistencies.
+
+If you add new features or introduce bigger changes, you might need to adjust or add new tests.
 
