@@ -40,7 +40,7 @@ You can now run the [run-telepresence script](https://github.com/SwissDataScienc
 
 You can use the Cypress tests in the `tests` folder to mock API responses easily. There are no additional requirements.
 
-See the [Tests](#tests) section for further information.
+See the [Tests](#test_tube-tests) section for further information.
 
 ## :technologist: Coding guidelines
 
