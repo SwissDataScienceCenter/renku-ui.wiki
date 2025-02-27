@@ -1,5 +1,7 @@
 # Develop
 
+_👷 WIP - Work in progress_
+
 > :information_source: This section refers to the React-based client and the Cypress tests. The Express-based server is deprecated.
 
 Developing for Renku UI is easy! You will only need a recent version of [NodeJS](https://nodejs.org/en), [NPM](https://www.npmjs.com/) and [Git](https://git-scm.com/).
