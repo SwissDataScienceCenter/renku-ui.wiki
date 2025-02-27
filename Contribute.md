@@ -1,8 +1,8 @@
-# Contribute
+# Contribute 📝
 
 We welcome contributions and feedback from everyone! There are different ways you can contribute to the Renku UI project.
 
-## 🐛 Report a bug
+## Report a bug 🐛
 
 Did you find something that doesn't work as expected? Did you spot any typos or broken links?
 
@@ -10,7 +10,7 @@ Whatever the problem you found, please [start a new `🐛 bug` discussion](https
 
 We encourage using the Discussions section over the Issues section for bug reports, as it allows for a more interactive and detailed conversation. A maintainer will care about opening issues with all the details so developers can work on them.
 
-## 💡 Suggest new ideas
+## Suggest new ideas 💡
 
 We are open to new ideas and encourage you to share them!
 
@@ -19,18 +19,18 @@ If you have a suggestion for a new feature, a new component, or a new interactio
 If you need help shaping your idea or prefer to contact us first, you can email us at hello@renku.io. There are [other ways to reach us](https://renku.notion.site/Contact-dd098db288ff433893a4d4d429da99c1); feel free to pick the one you prefer.
 
 
-## 📤 Open a Pull Request
+## Open a Pull Request 📤
 
 Code contributions are very welcome! You can pick any issue from the [Issues](https://github.com/SwissDataScienceCenter/renku-ui/issues) section.
 We keep that list curated so that all entries are actionable, but feel free to ask in a comment when in doubt. All issues marked as `Cooldown` should be relatively short. In contrast, the `ShapeUp` issues are bigger undertakings and are usually assigned to maintainers as they might require coordination with people on the backend, product, or design team.
 
 There is no need for a reference issue for trivial fixes like correcting typos or adjusting classes. More significant changes that do not reference an issue should be first discussed in the [Discussions section](https://github.com/SwissDataScienceCenter/renku-ui/discussions) section here on GitHub or directly with a maintainer.
 
-### Write code
+### Write code 👨‍💻
 
 If you wish to contribute new Pull requests, your code must satisfy specific standards we have set to simplify collaboration with the broader community. Please refer to the [[Develop]] section for further information.
 
-### Commit and push
+### Commit and push 📌
 
 When you are ready to submit your changes, please open a Pull Request. We require you to follow the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) standard for your commit messages. This will help us generate a proper changelog when we release. Here are the rules:
 
@@ -43,7 +43,7 @@ When you are ready to submit your changes, please open a Pull Request. We requir
 - Include a reference to the PR number at the end of the description (first line).
  If you use "squash-merge" on GitHub, this will be added automatically.
 
-### Deploy and merge
+### Deploy and merge 🔀
 
 Once you open a Pull Request, the CI will run the tests and check the code style.
 To ensure the code doesn't introduce regressions anywhere else in the platform and simplify the reviewer's life, we have an automatism to deploy the PR changes into a temporary environment.
@@ -52,11 +52,11 @@ To ensure the code doesn't introduce regressions anywhere else in the platform a
 
 To deploy the changes, you need to include a line with the text `/deploy` in the description of the PR. That will deploy a dev instance of Renkulab reachable at the URL `https://renku-ci-ui-<PR_number>.dev.renku.ch/`. The process takes a few minutes and Renku Bot will post the exact URL. The deployment can be further customized ([renku-action reference](https://github.com/SwissDataScienceCenter/renku-actions/tree/master/check-pr-description)), which is necessary whenever your code depends on backend changes.
 
-If everything is fine, a maintainer will review your changes and merge them into the `main` branch.
+If everything is fine, a maintainer will review your changes and merge them into the `main` branch. Maintainers are asked to ensure the [Cypress-based acceptance tests in the Renku repository](https://github.com/SwissDataScienceCenter/renku/tree/master/cypress-tests) are still compatible with the changes; they must be updated as part of the contribution flow.
 
 > Mind that your code will be [licensed as Apache 2.0](https://github.com/SwissDataScienceCenter/renku-ui/blob/main/LICENSE).
 
-### Release
+### Release 🚢
 
 We regularly release new versions of the Renku UI. We don't have a fully automated process, but that happens within weeks (at worst).
 
