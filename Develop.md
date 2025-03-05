@@ -40,7 +40,7 @@ See the [Tests](#test_tube-tests) section for further information.
 
 If you wish to contribute new Pull requests, your code must satisfy specific standards we have set to simplify collaboration with the broader community.
 
-* Stick to our tech stack and use the right tool for the right purpose. This way, we keep our codebase consistent. You can learn about the framework we use in the [[Architecture#frameworks]].
+* Stick to our tech stack and use the right tool for the right purpose. This way, we keep our codebase consistent. You can learn about the framework we use in the [[Architecture]] page.
 
 * Run the linter. This points out some bad coding practices, saving time to reviewers and trying to keep out common bugs.  We use [ESLint](https://eslint.org/) with [a few standard plugins and some customizations](https://github.com/SwissDataScienceCenter/renku-ui/blob/main/client/.eslintrc.json). You can see the status of your code by running `npm run lint` or integrating it in your IDE of choice.
 
@@ -50,4 +50,4 @@ If you wish to contribute new Pull requests, your code must satisfy specific sta
 
 * Format your code. We use [Prettier](https://prettier.io/) to keep the style as consistent as possible. This helps developers and reviewers, partially avoiding the use too many different flavors of TypeScript. You can run `npm run format` to format all the files automatically, or use the [Husky](https://typicode.github.io/husky/) automation we have in the main folder (install with `npm install`) to automatically format your code when committing. Prettier also integrates very well with the most common IDEs.
 
-* Update local tests. We have unit tests and [Cypress](https://www.cypress.io/) tests. They ensure complex functions work fine and React components show as expected. Depending on the changes, you might need to add new tests and/or update existing ones. Refer to the [[Architecture#tests]] page for further information.
+* Update local tests. We have unit tests and [Cypress](https://www.cypress.io/) tests. They ensure complex functions work fine and React components show as expected. Depending on the changes, you might need to add new tests and/or update existing ones. Refer to the [[Architecture]] page for further information.
