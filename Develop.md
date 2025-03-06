@@ -34,7 +34,7 @@ Mind that Telepresence might get stuck when the connection with your laptop is s
 
 You can use the [Cypress](https://www.cypress.io/) tests in the `tests` folder to mock API responses easily. There are no additional requirements.
 
-See the [Tests](#test_tube-tests) section for further information.
+See the [[Tests|Architecture#test-]] section for further information.
 
 ## Coding guidelines 📜
 
