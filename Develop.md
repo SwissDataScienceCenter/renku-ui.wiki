@@ -3,11 +3,14 @@
 Developing for Renku UI is easy! You will only need a recent version of [NodeJS](https://nodejs.org/en), [NPM](https://www.npmjs.com/) and [Git](https://git-scm.com/).
 You might need a few other tools, depending on which approach you choose.
 
-> This page refers to the React-based client and the Cypress tests. There is also an Express-based server, but it's deprecated and will be removed.
+> :information_source: This page refers to the React-based client and the Cypress tests. There is also an Express-based server, but it's deprecated and will be removed.
 
 ## Getting started 🚀
 
-Once you clone the Renku UI repository locally, go into the `client` folder and install the dependencies with the `npm install` command. You can now start the [Vite](https://vite.dev/) server with the command `npm run start` and the interface will be available at the local URL [localhost:3000](http://localhost:3000).
+Once you clone the Renku UI repository locally, go into the `client` folder and install the dependencies with the `npm install` command.
+You can now start the [Vite](https://vite.dev/) server with the command `npm run start` and the interface will be available at the local URL [localhost:3000](http://localhost:3000).
+
+> :information_source: Mind that you need a minimal configuration file in `public/config.json`. You can run the `run-telepresence-sh` script once to generate a valid one.
 
 The web interface requires interacting with backend components, and there are two ways to get the API responses you need:
 
@@ -28,7 +31,7 @@ Run the [run-telepresence script](https://github.com/SwissDataScienceCenter/renk
 When you stop Telepresence,  you'll see a 50x page for a short while and then the Kubernetes infrastructure will spin up a new pod serving the UI from the latest commit in the PR.  
 Mind that Telepresence might get stuck when the connection with your laptop is suddenly lost. If the 50x page persists, you can try to execute `telepresence uninstall --all-agents`. Wait until a new pristine pod comes online (i.e. the UI loads again) if you need to re-start Telepresence.
 
-> Alas, at the moment we don't support out-of-the-box using a public instance like [renkulab.io](https://renkulab.io/). Deploying all the infrastructure locally or in another Kubernetes cluster is [technically feasible](https://renku.readthedocs.io/en/latest/how-to-guides/admin/deploying-renku.html) but overkill.
+> :information_source: Alas, at the moment we don't support out-of-the-box using a public instance like [renkulab.io](https://renkulab.io/). Deploying all the infrastructure locally or in another Kubernetes cluster is [technically feasible](https://renku.readthedocs.io/en/latest/how-to-guides/admin/deploying-renku.html) but overkill.
 
 ### Mock responses 🎭
 
